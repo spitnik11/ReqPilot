@@ -1,0 +1,38 @@
+@'
+Campus Equipment Checkout Request
+
+The Student Media Lab currently manages camera, microphone, lighting, and laptop checkout requests through email and a shared spreadsheet. Students email the lab assistant to ask what equipment is available, and staff manually check the spreadsheet before replying. This process creates delays, duplicate bookings, and confusion about who is responsible for approving requests.
+
+The lab manager wants a simple equipment checkout system that allows students to submit requests online, view available equipment categories, choose pickup and return dates, and receive confirmation messages. Staff should be able to approve or deny requests, assign equipment, update item status, and export a weekly usage report.
+
+Current pain points include manual tracking, missed emails, unclear approval status, and limited visibility into which items are overdue. Staff members also spend too much time answering repeat questions about availability and pickup rules.
+
+The system should support three main user groups: students, lab assistants, and the lab manager. Students need a simple request form. Lab assistants need a dashboard for pending requests and equipment status. The lab manager needs reporting and visibility into usage trends.
+
+Functional requirements:
+- The system should allow students to submit equipment checkout requests.
+- The system should show available equipment categories.
+- The system should allow staff to approve, deny, or edit requests.
+- The system should track pickup dates, return dates, and overdue items.
+- The system should generate a weekly usage summary.
+- The system should send confirmation messages after approval or denial.
+
+Nonfunctional requirements:
+- The system must protect student contact information.
+- The system should be easy to use on a laptop or mobile device.
+- The system should load quickly during peak checkout times.
+- The system should keep a basic audit trail of request changes.
+
+Risks and constraints:
+- Some equipment records may be outdated.
+- Staff may need training before switching away from the spreadsheet.
+- The project timeline is short because the lab wants a working version before the next semester.
+- Privacy rules should be reviewed before storing student contact details.
+
+Open questions:
+- Who has final authority to approve high-value equipment requests?
+- Should students be allowed to cancel or modify requests after submission?
+- What information should appear in the weekly report?
+- Should overdue reminders be automatic or handled manually by staff?
+- What is the minimum viable version needed for launch?
+'@ | Set-Content -Encoding UTF8 samples/sample_request.txt
